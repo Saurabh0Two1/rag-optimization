@@ -1,0 +1,19 @@
+[project]
+name = "rag-optimization"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=5.0.1",
+    "einops>=0.8.2",
+    "llama-index>=0.14.23",
+    "llama-index-embeddings-huggingface>=0.7.0",
+    "llama-index-llms-huggingface>=0.7.0",
+    "llama-index-llms-ollama>=0.10.1",
+    "llama-index-vector-stores-qdrant>=0.10.2",
+    "qdrant-client>=1.19.0",
+    "torch>=2.13.0",
+    "tqdm>=4.70.0",
+    "transformers>=4.57.6",
+]
